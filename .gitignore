@@ -1,0 +1,12 @@
+# Only these go into the repository
+/*
+!/.gitignore
+!/README.md
+!/LICENSE.txt
+!/docs/
+!/plugins/
+!/tests/
+!/lab/
+/lab/run/
+/lab/old/
+__pycache__/
