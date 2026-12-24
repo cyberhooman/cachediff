@@ -13,7 +13,7 @@ So the usual check gives the wrong answer. This is one test machine, where I cha
 | `/usr/bin/chsh` | `57761f58dfff` clean | `3ff8059acfaf` |
 | `libpam.so.0.85.1` | `7e61037c89b0` clean | `b6b300554cc6` |
 
-After a restart the change is gone. The proof is in a memory image, and I found no plugin that compares it with the real files.
+After a restart the change is gone. The proof is in a memory image. When I published this on 23 December I knew no plugin that compares it with the real files. 13 hours later vol3-codediff came out (https://github.com/mohitb30/vol3-codediff). It starts from the running processes and compares their code. cachediff starts from the files in memory, so it also sees changed files that no process is running, changes in the data part of a program, and whole .deb packages work as the true copy.
 
 ## What it shows
 

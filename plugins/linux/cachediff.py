@@ -536,7 +536,8 @@ class CacheReader:
             self.fields = [
                 folio.relative_child_offset(name) for name in ("flags", "mapping", "index")
             ]
-            self.head_at = page.relative_child_offset("compound_head")
+            if not self.has_folios:  # Linux 7 has no field with this name any more
+                self.head_at = page.relative_child_offset("compound_head")
             # A folio is 2^order pages. The kernel has kept the order in three places so far,
             # each time in one byte at a fixed distance from the first page
             if folio.has_member("_folio_order"):  # 6.1 to 6.5
