@@ -99,7 +99,7 @@ My plugin was wrong twice on the way. On 5.10 it missed the changes in large blo
 - With packages as the true copy, the alarm means "changed without a write that Linux recorded". Somebody with root can write to the disk and set the time back. Compare with the disk to know which one it is.
 - Changes in the private memory of one process are not in the page cache. Use `linux.malfind` for those.
 - A folder on Windows can not hold two names that differ only in upper and lower case. A few Linux files get lost there. The plugin warns about it. Use a tar archive or the packages.
-- Tested on three Debian kernels: 5.10, 6.1 and 6.12. I have not tested other distributions. Kernels before 4.20 use another kind of tree, and that part has not seen a real image.
+- Tested on three Debian kernels, 5.10, 6.1 and 6.12, and on Alpine 3.25 with Linux 7.3. I have not tested other distributions. Kernels before 4.20 use another kind of tree, and that part has not seen a real image.
 
 ## Check it yourself
 
